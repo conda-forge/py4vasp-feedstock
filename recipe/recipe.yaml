@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: py4vasp
-  version: "0.11.3"
+  version: "1.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,12 +10,12 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/py4vasp-${{ version }}.tar.gz
-  sha256: 15116eb22d65a0b3311c63fdb75087093547ac214531df683cbc4da3ecead7ec
+  sha256: 0029ed6948af19cf0bada1a681489c05baa141ce4871ea27d50980270e0c2209
   patches:
     - nglview.patch
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
